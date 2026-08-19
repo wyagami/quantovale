@@ -1,0 +1,6 @@
+{
+  "name": "Quanto Vale? - Calculadora Inteligente de Preço",
+  "description": "Calculadora profissional de formação de preço de venda para produtos e serviços com conversão automática de unidades, análise de margem, diagnóstico de lucratividade e ficha técnica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
